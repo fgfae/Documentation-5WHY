@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FGF Documentation - 5WHY Forms</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        display: flex;
+        margin: 0;
+        background-color: #f9f9f9;
+    }
+
+    /* Sidebar */
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 250px;
+        height: 100vh;
+        background-color: #1a1a1a;
+        color: #fff;
+        padding: 20px;
+        overflow-y: auto;
+    }
+    .sidebar h2 {
+        font-size: 1.2em;
+        margin-bottom: 15px;
+        color: #fff;
+    }
+    .sidebar a {
+        display: block;
+        color: #bbb;
+        text-decoration: none;
+        margin-bottom: 8px;
+        padding: 5px 10px;
+        border-radius: 4px;
+    }
+    .sidebar a:hover {
+        background-color: #333;
+        color: #fff;
+    }
+
+    /* Main content */
+    .main-content {
+        margin-left: 270px;
+        padding: 20px;
+        flex: 1;
+    }
+
+    h1, h2, h3 {
+        margin-bottom: 10px;
+        color: #1a1a1a;
+    }
+    h1 { font-size: 2em; }
+    h2 { font-size: 1.5em; margin-top: 20px; }
+    h3 { font-size: 1.2em; margin-top: 15px; }
+
+    p { margin-bottom: 10px; }
+    ul, ol { margin-left: 20px; margin-bottom: 15px; }
+
+    .section {
+        background-color: #fff;
+        padding: 15px;
+        border: 1px solid #ddd;
+        margin-bottom: 15px;
+        border-radius: 8px;
+    }
+
+    pre {
+        background-color: #272822;
+        color: #f8f8f2;
+        padding: 10px;
+        border-radius: 5px;
+        overflow-x: auto;
+        margin-bottom: 10px;
+    }
+
+    @media(max-width: 768px) {
+        body { flex-direction: column; }
+        .sidebar { position: relative; width: 100%; height: auto; }
+        .main-content { margin-left: 0; }
+    }
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+    <img src="Images\FGF-Brands-Logo.jpeg" height="50px" width="50px"/>
+    <h2>FGF Wiki - 5WHY</h2>    
+    <a href="#introduction">Introduction</a>
+    <a href="#notification-cycle">Notification Cycle of a WHY</a>
+    <a href="#relevant-forms">Relevant Forms</a>
+    <a href="#amp-groups">Relevant AMP Group(s)</a>
+    <a href="#wmp-templates">Relevant WMP Template(s)</a>
+    <a href="#parent-form">Parent Form Details (5 WHY)</a>
+</div>
+
+<div class="main-content">
+<h1>FGF Documentation - Health & Safety 5WHY Forms</h1>
+
+<div class="section" id="introduction">
+    <h2>Introduction - What is 5WHY?</h2>
+    <p>Health & Safety 5WHY serves the purpose of identifying and rectifying the cause of workplace incidents. The purpose of the project is to streamline the process for creating, managing, and completing 5WHY reports.</p>
+    <p>The typical workflow consists of incidents reported via the H&S Incident Report portal having a respective 5WHY generated. The created 5WHY will contain relevant information such as the reference number, plant, zone, subzone, scenario, date & time of the injury, and the involved team member.</p>
+    <p>When the overall 5WHY incident form is created, also referred to as the parent form, a health & safety specialist will go into the form and begin to fill out additional details such as if the incident is major or minor and begin to populate WHYs.</p>
+    <p>WHYS are the fundamental units of a 5WHY report and are used to detail and capture the causes, actions, and resolutions of an incident. They are created by health & safety specialists which are then reviewed by health & safety leaders and eventually the health & safety VP.</p>
+</div>
+
+<div class="section" id="notification-cycle">
+    <h2>Introduction – Notification Cycle of a WHY</h2>
+    <img src="Images\MinorWithoutCommunication.png" height="500px" width="800px"/>
+    <img src="Images\MinorWithCommunication.png" height="500px" width="800px"/>
+    <img style="padding-left: 17.5%;" src="Images\MajorIncident.png" height="600px" width="600px"/>
+    <p><em>*Please note that the process for action owners within major incidents was changed in production, this was due to privacy concerns, as such action owners do not interact with the form and instead notify specialists or leaders when actions are complete.</em></p>
+</div>
+
+<div class="section" id="relevant-forms">
+    <h2>Introduction – Relevant Forms</h2>
+    <h3>UAT</h3>
+    <ul>
+        <li>Parent Form - <a href="https://fgfformsuat.fgfbrands.com/App/Edit/e20b4ad4-b8ad-4103-9876-e25269b5456d">5 Why New (TEST)</a></li>
+        <li>Child Form - <a href="https://fgfformsuat.fgfbrands.com/App/Edit/f42ca145-44cd-40f2-bd45-6715c254742d">5 WHY Assessment Form (TEST)</a></li>
+        <li>Tracker Form - <a href="https://fgfformsuat.fgfbrands.com/App/Edit/fbcafc34-8ac5-488c-a023-660e0e50fa14">Tracker – 5WHY</a></li>
+        <li>Team Member Master Form - <a href="https://fgfformsuat.fgfbrands.com/App/Edit/67072c78-4f11-43ca-9541-afbdb1d6aa0c">Health and Safety Team_Master Form v2</a></li>
+    </ul>
+    <h3>Prod</h3>
+    <ul>
+        <li>Parent Form – <a href="https://fgforms.fgfbrands.com/App/Edit/e20b4ad4-b8ad-4103-9876-e25269b5456d">5 WHY</a></li>
+        <li>Child Form – <a href="https://fgforms.fgfbrands.com/App/Edit/f42ca145-44cd-40f2-bd45-6715c254742d">5WHY Assessment Form</a></li>
+        <li>Tracker Form – <a href="https://fgforms.fgfbrands.com/App/Edit/fbcafc34-8ac5-488c-a023-660e0e50fa14">Tracker – 5WHY</a></li>
+        <li>Team Member Master Form – <a href="https://fgforms.fgfbrands.com/App/Edit/67072c78-4f11-43ca-9541-afbdb1d6aa0c">Health and Safety Team_Master Form v2</a></li>
+    </ul>
+</div>
+
+<div class="section" id="amp-groups">
+    <h2>Introduction – Relevant AMP Group(s)</h2>
+    <ul>
+        <li><strong>FGForms X 5 WHYS Users</strong> – Group that contains specialists, leaders, and VP so that they have access to the form.</li>
+        <li><strong>FG Forms X Reporting Team</strong> – Consists of the data team so that they have visibility on relevant information for the dashboard.</li>
+    </ul>
+</div>
+
+<div class="section" id="wmp-templates">
+    <h2>Introduction – Relevant WMP Template(s)</h2>
+    <p>All 5WHY WMP templates are located under the Application: FGFForms and Module: 5Why.</p>
+</div>
+
+<div class="section" id="parent-form">
+    <h2>Parent Form Details (5 WHY) – Field Details</h2>
+    <p>Many fields contained in the 5 WHY parent form are used in typical forms manner, but some are targeted and highly utilized in the scripting, automatically populated via the incident reporting, or used to authorize who is using the form. This section will serve to highlight and explain fields that the developer should be aware of when understanding or making changes to the response form script.</p>
+</div>
+
+</div>
+
+</body>
+</html>
